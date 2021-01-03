@@ -32,6 +32,6 @@ And this is where it could fail. If your model's layers have the exact same name
 However, if for some reason you had slightly different architecture, the function will fail.
 
 Here is an example with my code:
-![load_state_dict : keys don't match](https://lh3.google.com/u/0/d/1FA6VWHxNLqGZ8Vuq-Aq16NrDqOztDi9y=w1920-h966-iv1)
+![load_state_dict : keys don't match](http://lh3.google.com/u/0/d/1FA6VWHxNLqGZ8Vuq-Aq16NrDqOztDi9y=w1920-h966-iv1)
 
 
